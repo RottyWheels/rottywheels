@@ -39,8 +39,14 @@ I'm heading toward **data analysis**: using Python and SQL to turn operational d
 ### GitHub stats
 
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=RottyWheels&show_icons=true&hide_border=true&theme=transparent&count_private=true" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RottyWheels&layout=compact&hide_border=true&theme=transparent" alt="Top languages" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RottyWheels&theme=github_dark" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RottyWheels&theme=github" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RottyWheels&theme=github_dark" />
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RottyWheels&theme=github" alt="Top languages by commit" />
+</picture>
 </p>
 
 ### Contact
