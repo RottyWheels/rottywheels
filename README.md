@@ -4,9 +4,8 @@ Computer Science student at **UFBA** (Salvador, Brazil) and **Backend Developer 
 I'm heading toward **data analysis**: using Python and SQL to turn operational data into metrics that support decisions.
 
 - 💼 Building business rules, reports and dashboards in a large Ruby on Rails API, with PostgreSQL/PostGIS geospatial and full-text search
-- 📊 Marketing Director at **InfoJr UFBA**, leading a 10-person team with KPIs and funnel analysis (5x+ lead growth)
 - 🎓 Founding member of **LACEDA**, UFBA's academic league for data science and engineering
-- 🏆 Former competitive programming mentor at **GruPro UFBA** (dynamic programming and greedy algorithms)
+
 
 ### Tech
 
