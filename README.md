@@ -6,49 +6,40 @@ I'm heading toward **data analysis**: using Python and SQL to turn operational d
 - 💼 Building business rules, reports and dashboards in a large Ruby on Rails API, with PostgreSQL/PostGIS geospatial and full-text search
 - 🎓 Founding member of **LACEDA**, UFBA's academic league for data science and engineering
 
+### 🔭 Currently
 
-### Tech
+- Building **[Escriba](https://github.com/RottyWheels/Escriba)**, an essay-grading platform, toward its first deploy
+- Interning as a backend developer at Avantsoft (Rails, PostgreSQL/PostGIS)
+- Studying Computer Science at UFBA and taking part in LACEDA
 
-**Data:**
+### 🛠️ Tech
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![PostGIS](https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Google Analytics](https://img.shields.io/badge/Google_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-![Looker Studio](https://img.shields.io/badge/Looker_Studio-4285F4?style=flat-square&logo=looker&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
-
-**Development:**
-![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Ruby on Rails](https://img.shields.io/badge/Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### Featured projects
+### 📌 Featured projects
 
 | Project | Description |
 | --- | --- |
-| [CNEFE address geocoding](https://github.com/RottyWheels/Desafio_LACEDA_Edwu) | Matches 107 messy addresses to census tracts in Bahia using IBGE's CNEFE 2022 (9M rows, 1.4 GB), handling different spellings and formats. *Python* |
-| [Subreddit hyperlink graph analysis](https://github.com/RottyWheels/Analise-de-Dados-com-Grafo-do-Sub-reddit) | Graph analysis of the SNAP `soc-RedditHyperlinks` dataset: data cleaning, graph algorithms, notebook and written report. *Python, Jupyter* |
-| [Veridt (frontend)](https://github.com/RottyWheels/-MATA62---ENGENHARIA-DE-SOFTWARE-I-frontend) | Team project: a platform for capturing web pages as traceable digital evidence, with credits via Mercado Pago/Pix. I built most of the frontend and contributed to the [backend](https://github.com/igor377/MATA62---ENGENHARIA-DE-SOFTWARE-I). *TypeScript, Java/Spring Boot* |
-| [Veridt (architecture)](https://github.com/RottyWheels/ESA_Trabalho) | Architectural design of the same system: ADRs, component and package diagrams, architectural tactics. |
+| [**Escriba**](https://github.com/RottyWheels/Escriba) | Essay-grading platform for ENEM-style essays: teachers create classes and assignments, students submit text or PDF, teachers grade with highlights, comments and scores per competency. A ground-up rewrite of my 2023 thesis project: **1,100+ automated tests, 96% coverage, 40+ architecture decision records**, sandboxed PDF sanitization, mandatory MFA for teachers and LGPD account deletion. *Django 6, PostgreSQL 18, HTMX, Tailwind, Playwright, GitHub Actions* |
+| [CNEFE address geocoding](https://github.com/RottyWheels/Desafio_LACEDA_Edwu) | Matches 107 messy addresses to census tracts in Bahia using IBGE's CNEFE 2022 (**9M rows, 1.4 GB**), handling different spellings and formats; 74% matched to a tract. *Python, pandas, rapidfuzz* |
+| [Subreddit hyperlink graph analysis](https://github.com/RottyWheels/Analise-de-Dados-com-Grafo-do-Sub-reddit) | Graph analysis of the SNAP `soc-RedditHyperlinks` dataset: data cleaning, graph algorithms implemented from scratch and tested against networkx, centrality, robustness and a written report. *Python, Jupyter, LaTeX* |
+| [Veridt (frontend)](https://github.com/RottyWheels/-MATA62---ENGENHARIA-DE-SOFTWARE-I-frontend) | Team project: a platform for capturing web pages as traceable digital evidence, with credits via Mercado Pago/Pix. I built most of the frontend and contributed to the [backend](https://github.com/igor377/MATA62---ENGENHARIA-DE-SOFTWARE-I). [Architecture docs](https://github.com/RottyWheels/ESA_Trabalho): ADRs, diagrams and tactics. *TypeScript, Java/Spring Boot* |
 
-### GitHub stats
+### 📊 Top languages
 
-<p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RottyWheels&theme=github_dark" />
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RottyWheels&theme=github" alt="GitHub stats" />
-</picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RottyWheels&theme=github_dark" />
   <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=RottyWheels&theme=github" alt="Top languages by commit" />
 </picture>
-</p>
 
-### Contact
+### 📫 Contact
 
 [![Email](https://img.shields.io/badge/edwu.morais@gmail.com-555?style=flat-square&logo=gmail&logoColor=white)](mailto:edwu.morais@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edwu-morais)
