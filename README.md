@@ -8,7 +8,7 @@ I'm heading toward **data analysis**: using Python and SQL to turn operational d
 
 ### 🔭 Currently
 
-- Building **[Escriba](https://github.com/RottyWheels/Escriba)**, an essay-grading platform, toward its first deploy
+- Building **[Escriba](https://github.com/RottyWheels/Escriba)**, an essay-grading platform, now running in a [test environment](https://escriba-ecru.vercel.app/)
 - Interning as a backend developer at Avantsoft (Rails, PostgreSQL/PostGIS)
 - Studying Computer Science at UFBA and taking part in LACEDA
 
@@ -27,7 +27,7 @@ I'm heading toward **data analysis**: using Python and SQL to turn operational d
 
 | Project | Description |
 | --- | --- |
-| [**Escriba**](https://github.com/RottyWheels/Escriba) | Essay-grading platform for ENEM-style essays: teachers create classes and assignments, students submit text or PDF, teachers grade with highlights, comments and scores per competency. A ground-up rewrite of my 2023 thesis project at **IFBA** (Federal Institute of Bahia): **1,100+ automated tests, 96% coverage, 40+ architecture decision records**, sandboxed PDF sanitization, mandatory MFA for teachers and LGPD account deletion. *Django 6, PostgreSQL 18, HTMX, Tailwind, Playwright, GitHub Actions* |
+| [**Escriba**](https://github.com/RottyWheels/Escriba) | Essay-grading platform for ENEM-style essays: teachers create classes and assignments, students submit text or PDF, teachers grade with highlights, comments and scores per competency. A ground-up rewrite of my 2023 thesis project at **IFBA** (Federal Institute of Bahia): **1,600+ automated tests, 95% coverage, 70+ architecture decision records**, sandboxed PDF sanitization, mandatory MFA for teachers and LGPD account deletion. *Django 6, PostgreSQL 18, HTMX, Tailwind, Playwright, GitHub Actions* · [**Live demo**](https://escriba-ecru.vercel.app/) |
 | [CNEFE address geocoding](https://github.com/RottyWheels/Desafio_LACEDA_Edwu) | Matches 107 messy addresses to census tracts in Bahia using IBGE's CNEFE 2022 (**9M rows, 1.4 GB**), handling different spellings and formats; 74% matched to a tract. *Python, pandas, rapidfuzz* |
 | [Subreddit hyperlink graph analysis](https://github.com/RottyWheels/Analise-de-Dados-com-Grafo-do-Sub-reddit) | Graph analysis of the SNAP `soc-RedditHyperlinks` dataset: data cleaning, graph algorithms implemented from scratch and tested against networkx, centrality, robustness and a written report. *Python, Jupyter, LaTeX* |
 | [Veridt (frontend)](https://github.com/RottyWheels/-MATA62---ENGENHARIA-DE-SOFTWARE-I-frontend) | Team project: a platform for capturing web pages as traceable digital evidence, with credits via Mercado Pago/Pix. I built most of the frontend and contributed to the [backend](https://github.com/igor377/MATA62---ENGENHARIA-DE-SOFTWARE-I). [Architecture docs](https://github.com/RottyWheels/ESA_Trabalho): ADRs, diagrams and tactics. *TypeScript, Java/Spring Boot* |
